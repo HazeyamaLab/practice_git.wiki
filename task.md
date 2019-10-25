@@ -15,3 +15,4 @@
 |10/25|#1|1 4|
 |10/25|#1|1 4 6|
 |10/25|[#1](https://github.com/HazeyamaLabpractice_gitisssues/#1)|#1 #4 #6|
+|10/25|[#1](https://github.com/HazeyamaLab/practice_gitisssues/#1)|#1 #4 #6|
