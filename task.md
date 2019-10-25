@@ -3,3 +3,4 @@
 |日付|タスク番号|依存するタスク|
 |:--:|:--:|:--:|
 |10/25|[#1](https://github.com/HazeyamaLab/practice_gitisssues/#1)|#1 #4 #6|
+|10/25|[#1](https://github.com/HazeyamaLab/practice_git/issues/1)|#1 #4 #6|
