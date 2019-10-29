@@ -4,3 +4,4 @@
 |:--:|:--:|:--:|:--:|
 |10/25|#1|テストです||
 |10/29|[#13](https://github.com/HazeyamaLab/practice_git/issues/13)|task missラベルが貼られました||
+|10/29|[#11](https://github.com/HazeyamaLab/practice_git/issues/11)|task missラベルが貼られました||
