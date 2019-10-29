@@ -3,3 +3,4 @@
 |日付|タスク番号|ミスの内容|ミスした理由|
 |:--:|:--:|:--:|:--:|
 |10/25|#1|テストです||
+|10/29|[#13](https://github.com/HazeyamaLab/practice_git/issues/13)|task missラベルが貼られました||
