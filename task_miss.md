@@ -11,3 +11,4 @@
 依存しているタスクが間違っています。||
 |11/1|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
 |11/1|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
+|11/1|[#14](https://github.com/HazeyamaLab/practice_git/issues/14)|task missラベルが貼られました||
