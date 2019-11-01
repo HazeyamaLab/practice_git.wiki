@@ -11,3 +11,4 @@
 |10/29|[#11](https://github.com/HazeyamaLab/practice_git/issues/11)|[#7](https://github.com/HazeyamaLab/practice_git/issues/7)|
 |11/1|[#14](https://github.com/HazeyamaLab/practice_git/issues/14)|[#2](https://github.com/HazeyamaLab/practice_git/issues/2)|
 |11/1|[#14](https://github.com/HazeyamaLab/practice_git/issues/14)|[#2#3](https://github.com/HazeyamaLab/practice_git/issues/23)|
+|11/1|[#14](https://github.com/HazeyamaLab/practice_git/issues/14)|[#7#8](https://github.com/HazeyamaLab/practice_git/issues/78)|
