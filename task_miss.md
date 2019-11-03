@@ -24,3 +24,7 @@
 ](https://github.com/HazeyamaLab/practice_git/issues/14   
 )|
 依存しているタスクが間違っています。||
+|11/3|[##14    
+](https://github.com/HazeyamaLab/practice_git/issues/14    
+)|
+依存しているタスクが間違っています。||
