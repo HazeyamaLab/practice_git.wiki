@@ -37,3 +37,4 @@
 )|
 依存しているタスクが間違っています。||
 |11/3|[#12](https://github.com/HazeyamaLab/practice_git/issues/12)|依存しているタスクが間違っています。||
+|11/3|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
