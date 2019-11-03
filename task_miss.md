@@ -32,3 +32,7 @@
 ](https://github.com/HazeyamaLab/practice_git/issues/15 
 )|
 依存しているタスクが間違っています。||
+|11/3|[##10 
+](https://github.com/HazeyamaLab/practice_git/issues/10 
+)|
+依存しているタスクが間違っています。||
