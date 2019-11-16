@@ -25,3 +25,4 @@
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
+|11/16|[#20](https://github.com/HazeyamaLab/practice_git/issues/20)|task missラベルが貼られました||
