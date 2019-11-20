@@ -28,3 +28,4 @@
 |11/16|[#20](https://github.com/HazeyamaLab/practice_git/issues/20)|task missラベルが貼られました||
 |11/20|[#ては情報を示してくれてありがたいのですが、仕様が初版にリンクされているのは間違いですよね？インスペクションコメントを反映した最新版を示してください。](https://github.com/HazeyamaLab/practice_git/issues/ては情報を示してくれてありがたいのですが、仕様が初版にリンクされているのは間違いですよね？インスペクションコメントを反映した最新版を示してください。)|依頼としては情報を示してくれてありがたいのですが、仕様が初版にリンクされているのは間違いですよね？インスペクションコメントを反映した最新版を示してください。||
 |11/20|[#21](https://github.com/HazeyamaLab/practice_git/issues/21)|task missラベルが貼られました||
+|11/20|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|依存しているタスクが間違っています。||
