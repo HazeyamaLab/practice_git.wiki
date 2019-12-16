@@ -11,7 +11,7 @@
 |11/1|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
 |11/1|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
 |11/1|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|task missラベルが貼られました||
-|11/8|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|依存しているタスクが間違っています．　||
+|11/8|[#15](https://github.com/HazeyamaLab/practice_git/issues/15)|依存しているタスクが間違っています！！！||
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
 |11/11|[#18](https://github.com/HazeyamaLab/practice_git/issues/18)|task missラベルが貼られました||
