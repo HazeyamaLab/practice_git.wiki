@@ -5,4 +5,4 @@
 |1/24|[#29](https://github.com/HazeyamaLab/practice_git/issues/29)|task missラベルが貼られました||
 |1/24|[#30](https://github.com/HazeyamaLab/practice_git/issues/30)|task missラベルが貼られました||
 |1/24|[#28](https://github.com/HazeyamaLab/practice_git/issues/28)|仕様書が完成していない。||
-|1/24|[#33](https://github.com/HazeyamaLab/practice_git/issues/33)|task missラベルが貼られました||
+|1/24|[#33](https://github.com/HazeyamaLab/practice_git/issues/33)|クラス図が完成していない|確認不足|
